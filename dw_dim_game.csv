@@ -1,0 +1,321 @@
+game_key,app_id,game_name,primary_genre,all_genres,release_status,platforms,platform_count,game_url
+1,2272360,"Warhammer 40,000: Dawn of War IV",Action,"Action, Strategy",Pre-Purchase,Windows,1,https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/
+2,730,Counter-Strike 2,Action,"Action, Strategy",Released,"Windows, Linux",2,https://store.steampowered.com/app/730/CounterStrike_2/
+3,570,Dota 2,Action,"Action, RPG, Strategy, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/570/Dota_2/
+4,578080,PUBG: BATTLEGROUNDS,Action,"Action, Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/578080/PUBG_BATTLEGROUNDS/
+5,3393110,AION 2,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/3393110/AION_2/
+6,1091500,Cyberpunk 2077,Action,"Action, RPG",Released,"Windows, Mac",2,https://store.steampowered.com/app/1091500/Cyberpunk_2077/
+7,4262460,ROB RUN,Action,"Action, RPG, Simulation",Released,Windows,1,https://store.steampowered.com/app/4262460/ROB_RUN/
+8,1174180,Red Dead Redemption 2,Action,Action,Released,Windows,1,https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/
+9,1172470,Apex Legends™,Action,Action,Released,Windows,1,https://store.steampowered.com/app/1172470/Apex_Legends/
+10,359550,Tom Clancy's Rainbow Six Siege,Action,"Action, Strategy",Released,Windows,1,https://store.steampowered.com/app/359550/Tom_Clancys_Rainbow_Six_Siege/
+11,3240220,Grand Theft Auto V Enhanced,Action,Action,Released,Windows,1,https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/
+12,230410,Warframe,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/230410/Warframe/
+13,4162040,Zenless Zone Zero,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/4162040/Zenless_Zone_Zero/
+14,4115450,Phantom Blade Zero,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/4115450/Phantom_Blade_Zero/
+15,2138330,Cyberpunk 2077: Phantom Liberty,Action,"Action, RPG",Released,"Windows, Mac",2,https://store.steampowered.com/app/2138330/Cyberpunk_2077_Phantom_Liberty/
+16,4435490,Call of Duty®: Modern Warfare® 4,Action,Action,Released,Windows,1,https://store.steampowered.com/app/4435490/Call_of_Duty_Modern_Warfare_4/
+17,381210,Dead by Daylight,Action,"Action, Strategy",Released,Windows,1,https://store.steampowered.com/app/381210/Dead_by_Daylight/
+18,2767030,Marvel Rivals,Action,"Action, Strategy",Released,Windows,1,https://store.steampowered.com/app/2767030/Marvel_Rivals/
+19,2139460,Once Human,Action,Action,Released,Windows,1,https://store.steampowered.com/app/2139460/Once_Human/
+20,1426210,It Takes Two,Action,Action,Released,Windows,1,https://store.steampowered.com/app/1426210/It_Takes_Two/
+21,552990,World of Warships,Action,"Action, Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/552990/World_of_Warships/
+22,3768760,007 First Light,Action,Action,Released,Windows,1,https://store.steampowered.com/app/3768760/007_First_Light/
+23,1808500,ARC Raiders,Action,Action,Released,Windows,1,https://store.steampowered.com/app/1808500/ARC_Raiders/
+24,3681610,DRAGON QUEST MONSTERS: The Withered World,Action,"Action, RPG",Pre-Purchase,Windows,1,https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/
+25,2183900,"Warhammer 40,000: Space Marine 2",Action,Action,Released,Windows,1,https://store.steampowered.com/app/2183900/Warhammer_40000_Space_Marine_2/
+26,2947440,SILENT HILL f,Action,Action,Released,Windows,1,https://store.steampowered.com/app/2947440/SILENT_HILL_f/
+27,2406770,Bodycam,Action,"Action, Simulation",Released,Windows,1,https://store.steampowered.com/app/2406770/Bodycam/
+28,236390,War Thunder,Action,"Action, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/236390/War_Thunder/
+29,1203620,Enshrouded,Action,"Action, RPG, Indie",Released,Windows,1,https://store.steampowered.com/app/1203620/Enshrouded/
+30,2807960,Battlefield™ 6,Action,Action,Released,Windows,1,https://store.steampowered.com/app/2807960/Battlefield_6/
+31,3513350,Wuthering Waves,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/3513350/Wuthering_Waves/
+32,3564740,Where Winds Meet,Action,Action,Released,Windows,1,https://store.steampowered.com/app/3564740/Where_Winds_Meet/
+33,2001120,Split Fiction,Action,Action,Released,Windows,1,https://store.steampowered.com/app/2001120/Split_Fiction/
+34,1551360,Forza Horizon 5,Action,"Action, Simulation",Released,Windows,1,https://store.steampowered.com/app/1551360/Forza_Horizon_5/
+35,2288340,ACE COMBAT 8: WINGS OF THEVE,Action,Action,Released,Windows,1,https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/
+36,4126040,Aniimo,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/4126040/Aniimo/
+37,4078430,STAR WARS: Galactic Racer™,Action,Action,Released,Windows,1,https://store.steampowered.com/app/4078430/STAR_WARS_Galactic_Racer/
+38,252490,Rust,Action,"Action, Indie, Simulation",Released,"Windows, Mac",2,https://store.steampowered.com/app/252490/Rust/
+39,2909400,FINAL FANTASY VII REBIRTH,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/2909400/FINAL_FANTASY_VII_REBIRTH/
+40,990080,Hogwarts Legacy,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/990080/Hogwarts_Legacy/
+41,632360,Risk of Rain 2,Action,"Action, Indie",Released,Windows,1,https://store.steampowered.com/app/632360/Risk_of_Rain_2/
+42,3321460,Crimson Desert Enhanced,Action,"Action, RPG",Released,"Windows, Mac",2,https://store.steampowered.com/app/3321460/Crimson_Desert_Enhanced/
+43,438100,VRChat,Action,"Action, Simulation",Released,Windows,1,https://store.steampowered.com/app/438100/VRChat/
+44,1867240,WARDOGS,Action,"Action, Simulation",Released,Windows,1,https://store.steampowered.com/app/1867240/WARDOGS/
+45,1245620,ELDEN RING,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/1245620/ELDEN_RING/
+46,3932890,Escape from Tarkov,Action,"Action, Simulation",Released,Windows,1,https://store.steampowered.com/app/3932890/Escape_from_Tarkov/
+47,2507950,Delta Force,Action,Action,Released,Windows,1,https://store.steampowered.com/app/2507950/Delta_Force/
+48,1172710,Dune: Awakening,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/1172710/Dune_Awakening/
+49,3010850,Gears of War: E-Day,Action,Action,Released,Windows,1,https://store.steampowered.com/app/3010850/Gears_of_War_EDay/
+50,1973530,Limbus Company,Action,"Action, RPG, Strategy",Released,Windows,1,https://store.steampowered.com/app/1973530/Limbus_Company/
+51,1462040,FINAL FANTASY VII REMAKE INTERGRADE,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/1462040/FINAL_FANTASY_VII_REMAKE_INTERGRADE/
+52,1361210,"Warhammer 40,000: Darktide",Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/1361210/Warhammer_40000_Darktide/
+53,553850,HELLDIVERS™ 2,Action,Action,Released,Windows,1,https://store.steampowered.com/app/553850/HELLDIVERS_2/
+54,1962663,Call of Duty®: Warzone™,Action,Action,Released,Windows,1,https://store.steampowered.com/app/1962663/Call_of_Duty_Warzone/
+55,1962700,Subnautica 2,Action,Action,Released,Windows,1,https://store.steampowered.com/app/1962700/Subnautica_2/
+56,3751260,The Blood of Dawnwalker,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/3751260/The_Blood_of_Dawnwalker/
+57,394360,Hearts of Iron IV,Action,"Action, Strategy, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/
+58,306130,The Elder Scrolls® Online,Action,"Action, RPG",Released,"Windows, Mac",2,https://store.steampowered.com/app/306130/The_Elder_Scrolls_Online/
+59,431960,Wallpaper Engine,Action,"Action, Indie",Released,Windows,1,https://store.steampowered.com/app/431960/Wallpaper_Engine/
+60,440,Team Fortress 2,Action,Action,Released,"Windows, Linux",2,https://store.steampowered.com/app/440/Team_Fortress_2/
+61,374320,DARK SOULS™ III,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/374320/DARK_SOULS_III/
+62,2124490,SILENT HILL 2,Action,Action,Released,Windows,1,https://store.steampowered.com/app/2124490/SILENT_HILL_2/
+63,4508340,NTE: Neverness to Everness,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/4508340/NTE_Neverness_to_Everness/
+64,266410,iRacing,Action,"Action, Simulation",Released,Windows,1,https://store.steampowered.com/app/266410/iRacing/
+65,1551980,Clive Barker's Hellraiser: Revival,Action,Action,Released,Windows,1,https://store.steampowered.com/app/1551980/Clive_Barkers_Hellraiser_Revival/
+66,582660,Black Desert,Action,"Action, RPG, Strategy",Released,Windows,1,https://store.steampowered.com/app/582660/Black_Desert/
+67,1085660,Destiny 2,Action,Action,Released,Windows,1,https://store.steampowered.com/app/1085660/Destiny_2/
+68,4001890,How to Fish,Action,"Action, Indie",Released,Windows,1,https://store.steampowered.com/app/4001890/How_to_Fish/
+69,668580,Atomic Heart,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/668580/Atomic_Heart/
+70,2073620,Arena Breakout: Infinite,Action,Action,Released,Windows,1,https://store.steampowered.com/app/2073620/Arena_Breakout_Infinite/
+71,3241660,R.E.P.O.,Action,Action,Released,Windows,1,https://store.steampowered.com/app/3241660/REPO/
+72,960090,Bloons TD 6,Action,"Action, Strategy",Released,"Windows, Mac",2,https://store.steampowered.com/app/960090/Bloons_TD_6/
+73,292030,The Witcher 3: Wild Hunt — Remastered,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt_Remastered/
+74,739630,Phasmophobia,Action,"Action, Indie",Released,Windows,1,https://store.steampowered.com/app/739630/Phasmophobia/
+75,2661300,Grounded 2,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/2661300/Grounded_2/
+76,2399830,ARK: Survival Ascended,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/
+77,2668510,Red Dead Redemption,Action,Action,Released,Windows,1,https://store.steampowered.com/app/2668510/Red_Dead_Redemption/
+78,2221490,Tom Clancy’s The Division® 2,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/2221490/Tom_Clancys_The_Division_2/
+79,1172620,Sea of Thieves: 2026 Edition,Action,Action,Released,Windows,1,https://store.steampowered.com/app/1172620/Sea_of_Thieves_2026_Edition/
+80,2073850,THE FINALS,Action,Action,Released,Windows,1,https://store.steampowered.com/app/2073850/THE_FINALS/
+81,3669870,CONTROL Resonant,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/3669870/CONTROL_Resonant/
+82,284160,BeamNG.drive,Action,"Action, Simulation",Released,Windows,1,https://store.steampowered.com/app/284160/BeamNGdrive/
+83,1142710,Total War: WARHAMMER III,Action,"Action, Strategy",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/1142710/Total_War_WARHAMMER_III/
+84,3527290,PEAK,Action,Action,Released,Windows,1,https://store.steampowered.com/app/3527290/PEAK/
+85,1693980,Dead Space,Action,Action,Released,Windows,1,https://store.steampowered.com/app/1693980/Dead_Space/
+86,2357570,Overwatch®,Action,Action,Released,Windows,1,https://store.steampowered.com/app/2357570/Overwatch/
+87,813780,Age of Empires II: Definitive Edition,Action,"Action, Strategy",Released,"Windows, Mac",2,https://store.steampowered.com/app/813780/Age_of_Empires_II_Definitive_Edition/
+88,5510420,Dead by Daylight: Terrifier,Action,Action,Released,Windows,1,https://store.steampowered.com/app/5510420/Dead_by_Daylight_Terrifier/
+89,2246340,Monster Hunter Wilds,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/2246340/Monster_Hunter_Wilds/
+90,1818450,STALZONE,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/1818450/STALZONE/
+91,602960,Barotrauma,Action,"Action, Strategy, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/602960/Barotrauma/
+92,1289670,EA Play,Action,"Action, RPG, Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/1289670/EA_Play/
+93,440900,Conan Exiles Enhanced,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/440900/Conan_Exiles_Enhanced/
+94,570940,DARK SOULS™: REMASTERED,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/
+95,3055670,Risk of Rain 2: Hallowed Concepts,Action,"Action, Indie",Released,Windows,1,https://store.steampowered.com/app/3055670/Risk_of_Rain_2_Hallowed_Concepts/
+96,5001840,Crimson Desert Enhanced: Charting the Unknown,Action,"Action, RPG",Released,"Windows, Mac",2,https://store.steampowered.com/app/5001840/Crimson_Desert_Enhanced_Charting_the_Unknown/
+97,1286830,STAR WARS™: The Old Republic™,Action,"Action, RPG",Released,Windows,1,https://store.steampowered.com/app/1286830/STAR_WARS_The_Old_Republic/
+98,5037200,just volleyball,Action,"Action, Indie",Released,Windows,1,https://store.steampowered.com/app/5037200/just_volleyball/
+99,2483190,Forza Horizon 6,RPG,"RPG, Simulation",Released,Windows,1,https://store.steampowered.com/app/2483190/Forza_Horizon_6/
+100,1151340,Fallout 76,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/1151340/Fallout_76/
+101,1799840,Queen's Domain,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/1799840/Queens_Domain/
+102,4348910,Probably Stolen - Cyberpunk Shopkeeper Sim,RPG,"RPG, Simulation",Released,Windows,1,https://store.steampowered.com/app/4348910/Probably_Stolen_Cyberpunk_Shopkeeper_Sim/
+103,1086940,Baldur's Gate 3,RPG,"RPG, Strategy",Released,"Windows, Mac",2,https://store.steampowered.com/app/1086940/Baldurs_Gate_3/
+104,2344520,Diablo® IV,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2344520/Diablo_IV/
+105,2075800,STAR WARS Zero Company™,RPG,"RPG, Strategy",Released,Windows,1,https://store.steampowered.com/app/2075800/STAR_WARS_Zero_Company/
+106,1158310,Crusader Kings III,RPG,"RPG, Strategy, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/1158310/Crusader_Kings_III/
+107,3259780,FINAL FANTASY RESONANCE,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/3259780/FINAL_FANTASY_RESONANCE/
+108,413150,Stardew Valley,RPG,"RPG, Indie, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/413150/Stardew_Valley/
+109,108600,Project Zomboid,RPG,"RPG, Indie, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/108600/Project_Zomboid/
+110,489830,The Elder Scrolls V: Skyrim Special Edition,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/489830/The_Elder_Scrolls_V_Skyrim_Special_Edition/
+111,1374490,RuneScape: Dragonwilds,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/1374490/RuneScape_Dragonwilds/
+112,1643320,S.T.A.L.K.E.R. 2: Heart of Chornobyl,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/1643320/STALKER_2_Heart_of_Chornobyl/
+113,1623730,Palworld,RPG,"RPG, Indie",Released,Windows,1,https://store.steampowered.com/app/1623730/Palworld/
+114,881020,Granblue Fantasy: Relink,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/881020/Granblue_Fantasy_Relink/
+115,1285190,Borderlands 4,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/1285190/Borderlands_4/
+116,376210,The Isle,RPG,"RPG, Strategy, Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/376210/The_Isle/
+117,962130,Grounded,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/962130/Grounded/
+118,2054970,Dragon's Dogma 2,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2054970/Dragons_Dogma_2/
+119,2124120,SULFUR,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2124120/SULFUR/
+120,2074920,The First Descendant,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2074920/The_First_Descendant/
+121,3164330,Infinity Nikki,RPG,"RPG, Simulation",Released,Windows,1,https://store.steampowered.com/app/3164330/Infinity_Nikki/
+122,1669000,Age of Wonders 4,RPG,"RPG, Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/1669000/Age_of_Wonders_4/
+123,1903340,Clair Obscur: Expedition 33,RPG,"RPG, Indie",Released,Windows,1,https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/
+124,3218350,Melvor Idle 2: A RuneScape Adventure,RPG,RPG,Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/3218350/Melvor_Idle_2_A_RuneScape_Adventure/
+125,1449110,The Outer Worlds 2,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/1449110/The_Outer_Worlds_2/
+126,261550,Mount & Blade II: Bannerlord,RPG,"RPG, Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/261550/Mount_Blade_II_Bannerlord/
+127,4732690,Arknights: Endfield,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/4732690/Arknights_Endfield/
+128,105600,Terraria,RPG,"RPG, Indie",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/105600/Terraria/
+129,2638890,Onimusha: Way of the Sword,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2638890/Onimusha_Way_of_the_Sword/
+130,1912410,Minecraft Dungeons II,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/1912410/Minecraft_Dungeons_II/
+131,3052450,Morimens,RPG,"RPG, Strategy",Released,Windows,1,https://store.steampowered.com/app/3052450/Morimens/
+132,4231820,Castlevania: Belmont's Curse,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/4231820/Castlevania_Belmonts_Curse/
+133,47890,The Sims™ 3,RPG,"RPG, Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/47890/The_Sims_3/
+134,238960,Path of Exile,RPG,RPG,Released,"Windows, Mac",2,https://store.steampowered.com/app/238960/Path_of_Exile/
+135,335300,DARK SOULS™ II: Scholar of the First Sin,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/335300/DARK_SOULS_II_Scholar_of_the_First_Sin/
+136,2358720,Black Myth: Wukong,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2358720/Black_Myth_Wukong/
+137,1284210,Guild Wars 2®,RPG,"RPG, Strategy",Released,Windows,1,https://store.steampowered.com/app/1284210/Guild_Wars_2/
+138,2593290,Dragon's Dogma 2: Dark Arisen Expansion,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2593290/Dragons_Dogma_2_Dark_Arisen_Expansion/
+139,377160,Fallout 4,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/377160/Fallout_4/
+140,2840770,Avatar: Frontiers of Pandora™,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2840770/Avatar_Frontiers_of_Pandora/
+141,1771300,Kingdom Come: Deliverance II,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/1771300/Kingdom_Come_Deliverance_II/
+142,5090170,Disney Dreamlight Valley: The Keepsake Sea,RPG,"RPG, Simulation",Released,Windows,1,https://store.steampowered.com/app/5090170/Disney_Dreamlight_Valley_The_Keepsake_Sea/
+143,1272080,PAYDAY 3,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/1272080/PAYDAY_3/
+144,524220,NieR:Automata™,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/524220/NieRAutomata/
+145,3218230,ArcheAge Chronicles,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/3218230/ArcheAge_Chronicles/
+146,2622380,ELDEN RING NIGHTREIGN,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2622380/ELDEN_RING_NIGHTREIGN/
+147,2515020,FINAL FANTASY XVI,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2515020/FINAL_FANTASY_XVI/
+148,2057760,Esoteric Ebb,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2057760/Esoteric_Ebb/
+149,2186680,"Warhammer 40,000: Rogue Trader",RPG,"RPG, Strategy",Released,"Windows, Mac",2,https://store.steampowered.com/app/2186680/Warhammer_40000_Rogue_Trader/
+150,3629430,DREADMOOR,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/3629430/DREADMOOR/
+151,2778580,ELDEN RING Shadow of the Erdtree,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2778580/ELDEN_RING_Shadow_of_the_Erdtree/
+152,958260,DEAD OR ALIVE Xtreme Venus Vacation,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/958260/DEAD_OR_ALIVE_Xtreme_Venus_Vacation/
+153,1328670,Mass Effect™ Legendary Edition,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/1328670/Mass_Effect_Legendary_Edition/
+154,1774580,STAR WARS Jedi: Survivor™,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/1774580/STAR_WARS_Jedi_Survivor/
+155,2426960,Summoners War,RPG,"RPG, Strategy",Released,Windows,1,https://store.steampowered.com/app/2426960/Summoners_War/
+156,346110,ARK: Survival Evolved,RPG,"RPG, Indie",Released,"Windows, Mac",2,https://store.steampowered.com/app/346110/ARK_Survival_Evolved/
+157,814380,Sekiro™: Shadows Die Twice - GOTY Edition,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice_GOTY_Edition/
+158,3557620,Blue Archive,RPG,"RPG, Strategy",Released,Windows,1,https://store.steampowered.com/app/3557620/Blue_Archive/
+159,2322010,God of War Ragnarök,RPG,RPG,Released,Windows,1,https://store.steampowered.com/app/2322010/God_of_War_Ragnarök/
+160,4530370,Football Manager 27,Strategy,"Strategy, Simulation",Released,"Windows, Mac",2,https://store.steampowered.com/app/4530370/Football_Manager_27/
+161,5335510,Moon Sweepers,Strategy,"Strategy, Indie, Simulation",Released,"Windows, Mac",2,https://store.steampowered.com/app/5335510/Moon_Sweepers/
+162,949230,Cities: Skylines II,Strategy,"Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/949230/Cities_Skylines_II/
+163,281990,Stellaris,Strategy,"Strategy, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/281990/Stellaris/
+164,294100,RimWorld,Strategy,"Strategy, Indie, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/294100/RimWorld/
+165,2868840,Slay the Spire 2,Strategy,"Strategy, Indie",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/2868840/Slay_the_Spire_2/
+166,1449850,Yu-Gi-Oh! Master Duel,Strategy,"Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/1449850/YuGiOh_Master_Duel/
+167,3940610,EA SPORTS™ Madden NFL 27,Strategy,"Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/3940610/EA_SPORTS_Madden_NFL_27/
+168,1466860,Age of Empires IV: Anniversary Edition,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/1466860/Age_of_Empires_IV_Anniversary_Edition/
+169,5185890,Zombies Aren't Real,Strategy,"Strategy, Indie, Simulation",Released,"Windows, Mac",2,https://store.steampowered.com/app/5185890/Zombies_Arent_Real/
+170,3219030,Planet Zoo 2,Strategy,"Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/3219030/Planet_Zoo_2/
+171,518790,theHunter: Call of the Wild™,Strategy,"Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/518790/theHunter_Call_of_the_Wild/
+172,4032350,EA SPORTS™ College Football 27,Strategy,"Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/4032350/EA_SPORTS_College_Football_27/
+173,701160,Kingdom Two Crowns,Strategy,"Strategy, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/701160/Kingdom_Two_Crowns/
+174,3164500,Schedule I,Strategy,"Strategy, Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/3164500/Schedule_I/
+175,427520,Factorio,Strategy,"Strategy, Indie, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/427520/Factorio/
+176,1049590,Eternal Return,Strategy,"Strategy, Indie",Released,Windows,1,https://store.steampowered.com/app/1049590/Eternal_Return/
+177,289070,Sid Meier’s Civilization® VI,Strategy,"Strategy, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/289070/Sid_Meiers_Civilization_VI/
+178,4459590,Slotbound,Strategy,"Strategy, Indie",Released,"Windows, Mac",2,https://store.steampowered.com/app/4459590/Slotbound/
+179,1874880,Arma Reforger,Strategy,"Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/1874880/Arma_Reforger/
+180,2958130,Jurassic World Evolution 3,Strategy,"Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/2958130/Jurassic_World_Evolution_3/
+181,1295660,Sid Meier's Civilization VII,Strategy,"Strategy, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/1295660/Sid_Meiers_Civilization_VII/
+182,2592160,Dispatch,Strategy,"Strategy, Indie",Released,Windows,1,https://store.steampowered.com/app/2592160/Dispatch/
+183,208650,Batman™: Arkham Knight,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/208650/Batman_Arkham_Knight/
+184,648800,Raft,Strategy,"Strategy, Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/648800/Raft/
+185,641990,The Escapists 2,Strategy,"Strategy, Indie, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/641990/The_Escapists_2/
+186,444200,World of Tanks Blitz,Strategy,Strategy,Released,"Windows, Mac",2,https://store.steampowered.com/app/444200/World_of_Tanks_Blitz/
+187,526870,Satisfactory,Strategy,"Strategy, Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/526870/Satisfactory/
+188,3493540,Transport Fever 3,Strategy,"Strategy, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/3493540/Transport_Fever_3/
+189,5133900,Can 'Em All,Strategy,"Strategy, Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/5133900/Can_Em_All/
+190,1407200,World of Tanks,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/1407200/World_of_Tanks/
+191,5200620,Dungeonbound,Strategy,Strategy,Released,"Windows, Mac",2,https://store.steampowered.com/app/5200620/Dungeonbound/
+192,784150,Workers & Resources: Soviet Republic,Strategy,"Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/784150/Workers_Resources_Soviet_Republic/
+193,1363080,Manor Lords,Strategy,"Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/1363080/Manor_Lords/
+194,3784030,RACCOIN: Coin Pusher Roguelike,Strategy,Strategy,Released,"Windows, Mac",2,https://store.steampowered.com/app/3784030/RACCOIN_Coin_Pusher_Roguelike/
+195,322330,Don't Starve Together,Strategy,"Strategy, Indie",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/322330/Dont_Starve_Together/
+196,4678800,Train Sim World® 7,Strategy,"Strategy, Simulation",Released,Windows,1,https://store.steampowered.com/app/4678800/Train_Sim_World_7/
+197,255710,Cities: Skylines,Strategy,"Strategy, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/255710/Cities_Skylines/
+198,4618570,Booster Pack Heroes,Strategy,Strategy,Released,"Windows, Mac",2,https://store.steampowered.com/app/4618570/Booster_Pack_Heroes/
+199,218620,PAYDAY 2,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/218620/PAYDAY_2/
+200,251570,7 Days to Die,Strategy,"Strategy, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/251570/7_Days_to_Die/
+201,4493130,Ski-E-O! Ski Resort Tycoon,Strategy,"Strategy, Indie",Released,"Windows, Mac",2,https://store.steampowered.com/app/4493130/SkiEO_Ski_Resort_Tycoon/
+202,1934680,Age of Mythology: Retold,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/1934680/Age_of_Mythology_Retold/
+203,1602000,Hotel Architect,Strategy,"Strategy, Indie",Released,Windows,1,https://store.steampowered.com/app/1602000/Hotel_Architect/
+204,690830,Foundation,Strategy,"Strategy, Indie",Released,Windows,1,https://store.steampowered.com/app/690830/Foundation/
+205,2688950,Planet Coaster 2,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/2688950/Planet_Coaster_2/
+206,4336170,Age of Empires IV: Raiders of the North,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/4336170/Age_of_Empires_IV_Raiders_of_the_North/
+207,3105440,Heroes of Might and Magic: Olden Era,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/3105440/Heroes_of_Might_and_Magic_Olden_Era/
+208,304390,FOR HONOR™,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/304390/FOR_HONOR/
+209,529340,Victoria 3,Strategy,Strategy,Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/529340/Victoria_3/
+210,262060,Darkest Dungeon®,Strategy,"Strategy, Indie",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/262060/Darkest_Dungeon/
+211,835570,Conqueror's Blade,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/835570/Conquerors_Blade/
+212,356190,Middle-earth™: Shadow of War™,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/356190/Middleearth_Shadow_of_War/
+213,3274580,Anno 117: Pax Romana,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/3274580/Anno_117_Pax_Romana/
+214,1677280,Company of Heroes 3,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/1677280/Company_of_Heroes_3/
+215,393380,Squad,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/393380/Squad/
+216,286160,Tabletop Simulator,Strategy,"Strategy, Indie",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/286160/Tabletop_Simulator/
+217,107410,Arma 3,Strategy,Strategy,Released,"Windows, Mac",2,https://store.steampowered.com/app/107410/Arma_3/
+218,3022790,RimWorld - Odyssey,Strategy,"Strategy, Indie",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/3022790/RimWorld_Odyssey/
+219,916440,Anno 1800,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/916440/Anno_1800/
+220,2379780,Balatro,Strategy,"Strategy, Indie",Released,"Windows, Mac",2,https://store.steampowered.com/app/2379780/Balatro/
+221,3347400,GIRLS' FRONTLINE 2: EXILIUM,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/3347400/GIRLS_FRONTLINE_2_EXILIUM/
+222,1243830,Overcooked! All You Can Eat,Strategy,"Strategy, Indie",Released,Windows,1,https://store.steampowered.com/app/1243830/Overcooked_All_You_Can_Eat/
+223,9900,Star Trek Online,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/9900/Star_Trek_Online/
+224,457140,Oxygen Not Included,Strategy,"Strategy, Indie",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/457140/Oxygen_Not_Included/
+225,799960,Wizard101,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/799960/Wizard101/
+226,3609080,StarSavior,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/3609080/StarSavior/
+227,2185060,Two Point Museum,Strategy,Strategy,Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/2185060/Two_Point_Museum/
+228,1062090,Timberborn,Strategy,Strategy,Released,"Windows, Mac",2,https://store.steampowered.com/app/1062090/Timberborn/
+229,2437170,SMITE 2,Strategy,Strategy,Released,Windows,1,https://store.steampowered.com/app/2437170/SMITE_2/
+230,220200,Kerbal Space Program,Strategy,"Strategy, Indie",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/220200/Kerbal_Space_Program/
+231,2927200,Mount & Blade II: Bannerlord - War Sails,Strategy,"Strategy, Indie",Released,Windows,1,https://store.steampowered.com/app/2927200/Mount_Blade_II_Bannerlord_War_Sails/
+232,4019220,Dressmaker,Indie,"Indie, Simulation",Released,"Windows, Mac",2,https://store.steampowered.com/app/4019220/Dressmaker/
+233,227300,Euro Truck Simulator 2,Indie,"Indie, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/
+234,3224600,Am I Nima,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/3224600/Am_I_Nima/
+235,3809270,Euro Truck Simulator 2 - Coaches,Indie,"Indie, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/3809270/Euro_Truck_Simulator_2_Coaches/
+236,5472080,SHRED A BILLION,Indie,"Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/5472080/SHRED_A_BILLION/
+237,4656000,BOMBANANA!,Indie,Indie,Released,"Windows, Mac",2,https://store.steampowered.com/app/4656000/BOMBANANA/
+238,5175310,Worst Class Ever,Indie,"Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/5175310/Worst_Class_Ever/
+239,2929250,over the hill,Indie,"Indie, Simulation",Released,"Windows, Linux",2,https://store.steampowered.com/app/2929250/over_the_hill/
+240,753640,Outer Wilds,Indie,"Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/753640/Outer_Wilds/
+241,892970,Valheim,Indie,Indie,Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/892970/Valheim/
+242,244210,Assetto Corsa,Indie,"Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/244210/Assetto_Corsa/
+243,5266240,Potato Please,Indie,"Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/5266240/Potato_Please/
+244,1332010,Stray,Indie,Indie,Released,"Windows, Mac",2,https://store.steampowered.com/app/1332010/Stray/
+245,4253570,Reshine,Indie,"Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/4253570/Reshine/
+246,250900,The Binding of Isaac: Rebirth,Indie,Indie,Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/250900/The_Binding_of_Isaac_Rebirth/
+247,5458210,How They Built the Pyramids,Indie,"Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/5458210/How_They_Built_the_Pyramids/
+248,1943950,Escape the Backrooms,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/1943950/Escape_the_Backrooms/
+249,5228920,Brick by Brick: Tidy Up the Small Town!,Indie,"Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/5228920/Brick_by_Brick_Tidy_Up_the_Small_Town/
+250,1030300,Hollow Knight: Silksong,Indie,Indie,Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/
+251,3796990,Euro Truck Simulator 2 - Iceland,Indie,"Indie, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/3796990/Euro_Truck_Simulator_2_Iceland/
+252,4000,Garry's Mod,Indie,"Indie, Simulation",Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/4000/Garrys_Mod/
+253,3949040,RV There Yet?,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/3949040/RV_There_Yet/
+254,291550,Brawlhalla,Indie,Indie,Released,"Windows, Mac",2,https://store.steampowered.com/app/291550/Brawlhalla/
+255,3883570,Invokyr,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/3883570/Invokyr/
+256,3812600,ReStory: Chill Electronics Repairs,Indie,"Indie, Simulation",Released,"Windows, Mac",2,https://store.steampowered.com/app/3812600/ReStory_Chill_Electronics_Repairs/
+257,4704690,MECCHA CHAMELEON,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/4704690/MECCHA_CHAMELEON/
+258,1621690,Core Keeper,Indie,Indie,Released,"Windows, Linux",2,https://store.steampowered.com/app/1621690/Core_Keeper/
+259,5378110,One More Lawn,Indie,"Indie, Simulation",Released,Windows,1,https://store.steampowered.com/app/5378110/One_More_Lawn/
+260,1222700,A Way Out,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/1222700/A_Way_Out/
+261,275850,No Man's Sky,Indie,Indie,Released,"Windows, Mac",2,https://store.steampowered.com/app/275850/No_Mans_Sky/
+262,3115160,"Warhammer 40,000: Boltgun 2",Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/3115160/Warhammer_40000_Boltgun_2/
+263,3347910,Rat Game,Indie,Indie,Released,"Windows, Mac",2,https://store.steampowered.com/app/3347910/Rat_Game/
+264,268910,Cuphead,Indie,Indie,Released,"Windows, Mac",2,https://store.steampowered.com/app/268910/Cuphead/
+265,499170,Order of the Sinking Star,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/499170/Order_of_the_Sinking_Star/
+266,1145350,Hades II,Indie,Indie,Released,"Windows, Mac",2,https://store.steampowered.com/app/1145350/Hades_II/
+267,1476970,IdleOn - The Incremental MMO,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/1476970/IdleOn_The_Incremental_MMO/
+268,4108000,Machine Party,Indie,Indie,Released,"Windows, Linux",2,https://store.steampowered.com/app/4108000/Machine_Party/
+269,3669620,Warhammer Survivors,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/3669620/Warhammer_Survivors/
+270,2781620,Risk of Rain 2: Alloyed Collective,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/2781620/Risk_of_Rain_2_Alloyed_Collective/
+271,5160800,Find The Needle,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/5160800/Find_The_Needle/
+272,3070070,TCG Card Shop Simulator,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/3070070/TCG_Card_Shop_Simulator/
+273,1118520,Paralives,Indie,Indie,Released,"Windows, Mac",2,https://store.steampowered.com/app/1118520/Paralives/
+274,1057090,Ori and the Will of the Wisps,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/1057090/Ori_and_the_Will_of_the_Wisps/
+275,367520,Hollow Knight,Indie,Indie,Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/367520/Hollow_Knight/
+276,1313140,Cult of the Lamb,Indie,Indie,Released,"Windows, Mac",2,https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/
+277,3687090,Dice Hoarder,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/3687090/Dice_Hoarder/
+278,242760,The Forest,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/242760/The_Forest/
+279,880940,Pummel Party,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/880940/Pummel_Party/
+280,1913120,Tears of Metal,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/1913120/Tears_of_Metal/
+281,4968640,Japanese Ramen Simulator,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/4968640/Japanese_Ramen_Simulator/
+282,4990940,PC Store Together,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/4990940/PC_Store_Together/
+283,4197610,Librarian: Tidy Up the Arcane Library!,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/4197610/Librarian_Tidy_Up_the_Arcane_Library/
+284,1868140,DAVE THE DIVER,Indie,Indie,Released,"Windows, Mac",2,https://store.steampowered.com/app/1868140/DAVE_THE_DIVER/
+285,5066010,Here Comes the Horde,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/5066010/Here_Comes_the_Horde/
+286,1826140,RimWorld - Biotech,Indie,Indie,Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/1826140/RimWorld_Biotech/
+287,4113940,Sovereign Tower,Indie,Indie,Released,"Windows, Linux",2,https://store.steampowered.com/app/4113940/Sovereign_Tower/
+288,1562430,DREDGE,Indie,Indie,Released,"Windows, Mac",2,https://store.steampowered.com/app/1562430/DREDGE/
+289,5610810,Enshrouded - Winter Hearth Pack,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/5610810/Enshrouded_Winter_Hearth_Pack/
+290,645390,Factorio: Space Age,Indie,Indie,Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/645390/Factorio_Space_Age/
+291,2950790,IRON NEST: Heavy Turret Simulator,Indie,Indie,Released,Windows,1,https://store.steampowered.com/app/2950790/IRON_NEST_Heavy_Turret_Simulator/
+292,4080220,EA SPORTS FC™ 27,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/4080220/EA_SPORTS_FC_27/
+293,4356430,NBA 2K27,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/4356430/NBA_2K27/
+294,1222670,The Sims™ 4,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/1222670/The_Sims_4/
+295,1401590,Disney Dreamlight Valley,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/1401590/Disney_Dreamlight_Valley/
+296,3224770,Umamusume: Pretty Derby,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/3224770/Umamusume_Pretty_Derby/
+297,5527800,No Asteroids,Simulation,Simulation,Released,"Windows, Mac",2,https://store.steampowered.com/app/5527800/No_Asteroids/
+298,2537590,Microsoft Flight Simulator 2024,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/2537590/Microsoft_Flight_Simulator_2024/
+299,4954910,Scam With Your Friends,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/4954910/Scam_With_Your_Friends/
+300,3059520,F1® 25,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/3059520/F1_25/
+301,1665460,eFootball™,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/1665460/eFootball/
+302,4025700,Heartopia,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/4025700/Heartopia/
+303,2300320,Farming Simulator 25,Simulation,Simulation,Released,"Windows, Mac",2,https://store.steampowered.com/app/2300320/Farming_Simulator_25/
+304,270880,American Truck Simulator,Simulation,Simulation,Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/270880/American_Truck_Simulator/
+305,1465360,SnowRunner,Simulation,Simulation,Released,"Windows, Mac",2,https://store.steampowered.com/app/1465360/SnowRunner/
+306,221100,DayZ,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/221100/DayZ/
+307,3892270,Gamble With Your Friends,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/3892270/Gamble_With_Your_Friends/
+308,2399420,Le Mans Ultimate,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/2399420/Le_Mans_Ultimate/
+309,4576490,Casualties: Unknown,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/4576490/Casualties_Unknown/
+310,4312190,CRACK,Simulation,Simulation,Released,"Windows, Mac, Linux",3,https://store.steampowered.com/app/4312190/CRACK/
+311,1326470,Sons Of The Forest,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/1326470/Sons_Of_The_Forest/
+312,3722330,Shift At Midnight,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/3722330/Shift_At_Midnight/
+313,5306540,Groundwork Simulator,Simulation,Simulation,Released,"Windows, Mac",2,https://store.steampowered.com/app/5306540/Groundwork_Simulator/
+314,805550,Assetto Corsa Competizione,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/805550/Assetto_Corsa_Competizione/
+315,2456740,inZOI,Simulation,Simulation,Released,"Windows, Mac",2,https://store.steampowered.com/app/2456740/inZOI/
+316,311210,Call of Duty®: Black Ops III,Simulation,Simulation,Released,"Windows, Mac",2,https://store.steampowered.com/app/311210/Call_of_Duty_Black_Ops_III/
+317,2495100,Hello Kitty Island Adventure,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/2495100/Hello_Kitty_Island_Adventure/
+318,714010,Aimlabs,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/714010/Aimlabs/
+319,5279840,SCRAPSCRAP,Simulation,Simulation,Released,"Windows, Linux",2,https://store.steampowered.com/app/5279840/SCRAPSCRAP/
+320,1783560,The Last Caretaker,Simulation,Simulation,Released,Windows,1,https://store.steampowered.com/app/1783560/The_Last_Caretaker/
